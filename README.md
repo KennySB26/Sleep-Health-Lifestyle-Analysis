@@ -167,3 +167,9 @@ The analysis highlights the importance of examining demographic, occupational, a
 I am a respiratory therapist with ICU experience and a graduate student pursuing a Master's degree in Healthcare Analytics. My professional interests include clinical outcomes analysis, healthcare business intelligence, population health, and data-driven healthcare decision-making.
 
 My goal is to combine clinical expertise with analytical skills to support healthcare quality improvement, operational efficiency, and improved patient outcomes.
+## Download Interactive Power BI Report
+
+[Download the Power BI Report (.pbix)](Sleep_Health_Lifestyle_Analytics.pbix)
+
+Open the downloaded file using Microsoft Power BI Desktop
+to explore the interactive dashboards, slicers, and visualizations.
